@@ -169,8 +169,8 @@
         
         /* Hero Section */
         .hero {
-            background: linear-gradient(135deg, rgba(108, 92, 231, 0.8) 0%, rgba(78, 140, 255, 0.8) 100%), url(Img/img5\ \(4\).jpg);
-            /*background-image: url(Img/img5\ \(5\).jpg);*/
+            /*background: linear-gradient(135deg, rgba(108, 92, 231, 0.8) 0%, rgba(78, 140, 255, 0.8) 100%), url(Img/img5\ \(4\).jpg);*/
+            background-image: url(Img/img5\ \(4\).jpg);
             background-size: cover;
             background-position: center;
             color: white;
@@ -738,4 +738,5 @@
             .ai-content, .about-content {
                 flex-direction: column;
             }
+
         }
